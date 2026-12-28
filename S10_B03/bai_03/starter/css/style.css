@@ -67,14 +67,6 @@ h3 {
   gap: 8px;
 }
 
-.search-form button {
-  padding: 8px 16px;
-  border: 1px solid #1f5f8b;
-  border-radius: 6px;
-  background-color: #1f5f8b;
-  color: #ffffff;
-}
-
 .cart-link {
   padding: 8px 16px;
   border-radius: 20px;
